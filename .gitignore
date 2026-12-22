@@ -32,3 +32,6 @@ env/
 .coverage
 htmlcov/
 *.log
+
+# Beads / Dolt gate locks
+*.gate.lock*
